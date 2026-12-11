@@ -1,0 +1,110 @@
+[
+  {
+    "key": "01_workload",
+    "finding": "November averaged 82.7 UK invoices per calendar day, 2.05 times the Jan-Aug average.",
+    "alt": "Line chart of UK purchase invoices per calendar day in January-November 2011. Earlier months are muted, September-November is lightly shaded, the dashed January-August reference is directly labelled 40.4 per day, and November is directly labelled 82.7.",
+    "final": true
+  },
+  {
+    "key": "02_popularity",
+    "finding": "The heart tea-light holder leads invoice frequency, while the red jumbo bag is second.",
+    "alt": "Eight sorted horizontal bars use product names and directly labelled counts. The red retrospot jumbo bag is teal and labelled Pilot anchor at 1,776 invoices. Other products and structural elements are muted.",
+    "final": true
+  },
+  {
+    "key": "03_companions",
+    "finding": "The red jumbo bag shares 512, 448, 430 and 362 discovery invoices with its four strongest eligible companions.",
+    "alt": "Sorted companion bars show pink polkadot 512, Suki 448, vintage paisley 430 and baroque black/white 362 shared discovery invoices with the red jumbo bag. Teal and a direct Strongest link label identify the leading pair. Counts overlap in invoice identity.",
+    "final": true
+  },
+  {
+    "key": "04_persistence",
+    "finding": "Red-bag companion share falls from 71.7% to 64.5%, but remains above half in the later period.",
+    "alt": "Slopegraph retains a full 0-to-100 percent scale. The selection endpoint is muted at 71.7 percent, 838 of 1,168 invoices. The later endpoint is teal at 64.5 percent, 392 of 608. A direct annotation states the 7.3-percentage-point decrease.",
+    "final": true
+  },
+  {
+    "key": "05_pilot_counts",
+    "finding": "1,564 UK invoices contain at least two of the five selected products.",
+    "alt": "Bars count invoices with zero through five selected products. The two-through-five subset is teal and its combined 1,564-invoice count is directly annotated.",
+    "final": false
+  },
+  {
+    "key": "06_network",
+    "finding": "The selected five products form a network with 10 observed links.",
+    "alt": "NetworkX graph uses readable product names inside five nodes. Teal anchor links and a thicker teal outline focus the red jumbo bag. Other relationships are light grey. Edge width encodes shared discovery invoices, and node area encodes displayed weighted degree plus a base.",
+    "final": true
+  },
+  {
+    "key": "07_hierarchy",
+    "finding": "The 1,564 multi-product pilot invoices represent 10.0% of UK invoices.",
+    "alt": "An editable-data tree partitions 17,406 invoices into 15,716 UK and 1,690 international. UK leaves are 12,918 with none of the selected products, 1,234 with one, and 1,564 with at least two. The pilot leaf is teal and labelled 10.0 percent.",
+    "final": true
+  },
+  {
+    "key": "08_multivariate",
+    "finding": "Frequency, gross purchase value and median price answer different product questions.",
+    "alt": "Two scatterplot facets share both scales and divide products by median unit price. Context points are muted. An outlined point and direct red-bag label identify the anchor without colour alone.",
+    "final": true
+  },
+  {
+    "key": "09_heatmap",
+    "finding": "Calendar-day denominators keep weekday/hour comparisons exposure-adjusted.",
+    "alt": "A single-hue teal heatmap encodes mean UK invoice counts by weekday and source hour. The highest cell, Wednesday at 12:00, is outlined and directly labelled 10.4. Values describe invoice entry, not warehouse picking shifts.",
+    "final": true
+  },
+  {
+    "key": "10_order_values",
+    "finding": "Large orders make gross-value averages a poor substitute for measuring picking time.",
+    "alt": "Histogram of invoice purchase values from GBP 0 to 1,000. The visible proportion is labelled; all positive invoices remain in the analysis.",
+    "final": false
+  },
+  {
+    "key": "11_country",
+    "finding": "The UK supplies most retained invoices, so the pilot analysis uses one market.",
+    "alt": "Horizontal bars compare the leading country invoice counts using one teal UK highlight and grey context.",
+    "final": false
+  },
+  {
+    "key": "12_monthly_persistence",
+    "finding": "Monthly shares vary, which supports a monitored pilot instead of assuming a fixed rate.",
+    "alt": "Monthly companion shares use a 0-to-100 percent scale and lightly shade the fixed September-November check period.",
+    "final": false
+  },
+  {
+    "key": "13_prices",
+    "finding": "The pilot products have similar recorded prices, but price does not measure walking or handling time.",
+    "alt": "Five horizontal bars compare median recorded unit prices of the selected products. Price does not enter the product-selection rule.",
+    "final": false
+  },
+  {
+    "key": "14_default_companions",
+    "finding": "Default partner bars use the identical four discovery counts as the redesigned chart.",
+    "alt": "Default vertical bars preserve the four values before names, sorting, direct labels and one highlight.",
+    "final": false
+  },
+  {
+    "key": "15_default_workload",
+    "finding": "The default and redesigned monthly displays retain the same eleven normalized rates.",
+    "alt": "Default line graph retains the eleven monthly rates before direct labels, restrained marks and a comparison-period band.",
+    "final": false
+  },
+  {
+    "key": "16_pie_avoid",
+    "finding": "The pie shows composition but makes exact comparison less direct.",
+    "alt": "Two-slice pie of UK and international invoice shares, retained as the visual-to-avoid example.",
+    "final": false
+  },
+  {
+    "key": "17_pie_redesign",
+    "finding": "The redesigned bars retain the identical two shares and provide a common baseline.",
+    "alt": "Two horizontal bars replace the pie with a shared zero, printed percentages and one UK highlight.",
+    "final": false
+  },
+  {
+    "key": "20_story_overview",
+    "finding": "The largest panel establishes workload; two smaller panels show pilot scope and the later-period check.",
+    "alt": "One large workload line occupies the left of a three-panel overview. The two smaller right panels show 1,564 UK invoices, or 10.0 percent, with multiple pilot products, and companion shares of 71.7 and 64.5 percent. Different measures remain in separate labelled panels.",
+    "final": true
+  }
+]

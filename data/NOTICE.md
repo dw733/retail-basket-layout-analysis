@@ -1,0 +1,1 @@
+Online Retail: Chen, D. (2015). UCI Machine Learning Repository. DOI https://doi.org/10.24432/C5BW33. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. The original workbook is downloaded separately. Derived tables aggregate UK purchase invoices. Layout coordinates are illustrative; no measured warehouse layout or picking times were supplied.

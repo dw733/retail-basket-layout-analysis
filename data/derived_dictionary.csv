@@ -1,0 +1,6 @@
+field,type,definition
+pilot_count,derived integer,Distinct selected pilot products in a UK purchase invoice; from 0 to 5.
+has_anchor,derived boolean,Whether a UK invoice contains the red retrospot jumbo bag.
+anchor_with_other,derived boolean,Anchor invoice containing at least one of the other four selected products.
+orders_per_calendar_day,derived numeric,"Distinct purchase invoices divided by calendar days in the complete month, including zero-order days."
+weighted_degree,derived count,Sum of shared-basket edge weights incident to a node in the displayed five-product network. Edges can overlap in invoice identity.

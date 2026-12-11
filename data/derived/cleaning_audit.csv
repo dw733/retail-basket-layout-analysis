@@ -1,0 +1,8 @@
+step,remaining,removed
+Source workbook,541909,0
+Remove exact duplicate rows,536641,5268
+Valid invoice date,536641,0
+Complete months Jan-Nov 2011,469414,67227
+Positive non-cancelled purchase lines,459054,10360
+Product-like stock codes,456599,2455
+Known description and country,456599,0

@@ -1,0 +1,417 @@
+{
+  "raw_rows": 541909,
+  "clean_rows": 456599,
+  "uk_rows": 416633,
+  "uk_orders": 15716,
+  "all_orders": 17406,
+  "variables": 15,
+  "missing_customer_lines": 108239,
+  "countries": 37,
+  "anchor": "85099B",
+  "pilot_codes": [
+    "85099B",
+    "22386",
+    "21931",
+    "22411",
+    "85099C"
+  ],
+  "names": {
+    "85099B": "JUMBO BAG RED RETROSPOT",
+    "22386": "JUMBO BAG PINK POLKADOT",
+    "21931": "JUMBO STORAGE BAG SUKI",
+    "22411": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+    "85099C": "JUMBO  BAG BAROQUE BLACK WHITE"
+  },
+  "short_names": {
+    "85099B": "Red retrospot",
+    "22386": "Pink polkadot",
+    "21931": "Suki",
+    "22411": "Vintage paisley",
+    "85099C": "Baroque black/white"
+  },
+  "selection_top_products": [
+    "85123A",
+    "47566",
+    "85099B",
+    "22423",
+    "20725",
+    "84879",
+    "22383",
+    "22386",
+    "22720",
+    "22457",
+    "21931",
+    "20727",
+    "21212",
+    "22411",
+    "23298",
+    "20728",
+    "22384",
+    "82482",
+    "22993",
+    "22178",
+    "22197",
+    "22469",
+    "22382",
+    "22699",
+    "22697",
+    "22960",
+    "22666",
+    "21080",
+    "23203",
+    "85099C"
+  ],
+  "eligible_pair_count": 186,
+  "anchor_partners": [
+    {
+      "code": "22386",
+      "name": "JUMBO BAG PINK POLKADOT",
+      "short_name": "Pink polkadot",
+      "discovery_shared": 512,
+      "discovery_lift": 5.661139149242971,
+      "confirmation_shared": 221,
+      "confirmation_lift": 6.599802631578948
+    },
+    {
+      "code": "21931",
+      "name": "JUMBO STORAGE BAG SUKI",
+      "short_name": "Suki",
+      "discovery_shared": 448,
+      "discovery_lift": 5.157065115406268,
+      "confirmation_shared": 193,
+      "confirmation_lift": 6.243930921052632
+    },
+    {
+      "code": "22411",
+      "name": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+      "short_name": "Vintage paisley",
+      "discovery_shared": 430,
+      "discovery_lift": 5.125388613620908,
+      "confirmation_shared": 179,
+      "confirmation_lift": 5.4460845982511135
+    },
+    {
+      "code": "85099C",
+      "name": "JUMBO  BAG BAROQUE BLACK WHITE",
+      "short_name": "Baroque black/white",
+      "discovery_shared": 362,
+      "discovery_lift": 5.3461823193779034,
+      "confirmation_shared": 163,
+      "confirmation_lift": 6.131827570379437
+    }
+  ],
+  "periods": [
+    {
+      "period": "Jan-Aug",
+      "orders": 9815,
+      "anchor_baskets": 1168,
+      "anchor_with_other": 838,
+      "anchor_companion_rate": 0.7174657534246576,
+      "at_least_one_pilot": 1845,
+      "multi_pilot_orders": 1086,
+      "multi_pilot_share": 0.11064696892511462
+    },
+    {
+      "period": "Sep-Nov",
+      "orders": 5901,
+      "anchor_baskets": 608,
+      "anchor_with_other": 392,
+      "anchor_companion_rate": 0.6447368421052632,
+      "at_least_one_pilot": 953,
+      "multi_pilot_orders": 478,
+      "multi_pilot_share": 0.08100321979325538
+    },
+    {
+      "period": "All",
+      "orders": 15716,
+      "anchor_baskets": 1776,
+      "anchor_with_other": 1230,
+      "anchor_companion_rate": 0.6925675675675675,
+      "at_least_one_pilot": 2798,
+      "multi_pilot_orders": 1564,
+      "multi_pilot_share": 0.09951641639093917
+    }
+  ],
+  "monthly": [
+    {
+      "Month": "2011-01",
+      "orders": 966,
+      "gross": 544839.2,
+      "calendar_days": 31,
+      "orders_per_calendar_day": 31.161290322580644
+    },
+    {
+      "Month": "2011-02",
+      "orders": 990,
+      "gross": 417288.59,
+      "calendar_days": 28,
+      "orders_per_calendar_day": 35.357142857142854
+    },
+    {
+      "Month": "2011-03",
+      "orders": 1302,
+      "gross": 570654.58,
+      "calendar_days": 31,
+      "orders_per_calendar_day": 42.0
+    },
+    {
+      "Month": "2011-04",
+      "orders": 1148,
+      "gross": 464783.5,
+      "calendar_days": 30,
+      "orders_per_calendar_day": 38.266666666666666
+    },
+    {
+      "Month": "2011-05",
+      "orders": 1518,
+      "gross": 617446.61,
+      "calendar_days": 31,
+      "orders_per_calendar_day": 48.96774193548387
+    },
+    {
+      "Month": "2011-06",
+      "orders": 1379,
+      "gross": 604242.08,
+      "calendar_days": 30,
+      "orders_per_calendar_day": 45.96666666666667
+    },
+    {
+      "Month": "2011-07",
+      "orders": 1317,
+      "gross": 574652.33,
+      "calendar_days": 31,
+      "orders_per_calendar_day": 42.483870967741936
+    },
+    {
+      "Month": "2011-08",
+      "orders": 1195,
+      "gross": 577412.95,
+      "calendar_days": 31,
+      "orders_per_calendar_day": 38.54838709677419
+    },
+    {
+      "Month": "2011-09",
+      "orders": 1631,
+      "gross": 874645.6,
+      "calendar_days": 30,
+      "orders_per_calendar_day": 54.36666666666667
+    },
+    {
+      "Month": "2011-10",
+      "orders": 1789,
+      "gross": 908848.37,
+      "calendar_days": 31,
+      "orders_per_calendar_day": 57.70967741935484
+    },
+    {
+      "Month": "2011-11",
+      "orders": 2481,
+      "gross": 1280091.99,
+      "calendar_days": 30,
+      "orders_per_calendar_day": 82.7
+    }
+  ],
+  "early_orders_per_calendar_day": 40.390946502057616,
+  "november_daily_ratio": 2.047488537952114,
+  "top_products": [
+    {
+      "StockCode": "85123A",
+      "orders": 1824,
+      "quantity": 31150,
+      "gross": 86624.38,
+      "price": 2.95,
+      "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "short_name": "Heart tea-light holder"
+    },
+    {
+      "StockCode": "85099B",
+      "orders": 1776,
+      "quantity": 41075,
+      "gross": 80386.95,
+      "price": 2.08,
+      "name": "JUMBO BAG RED RETROSPOT",
+      "short_name": "Red retrospot"
+    },
+    {
+      "StockCode": "47566",
+      "orders": 1524,
+      "quantity": 16631,
+      "gross": 91677.96,
+      "price": 4.95,
+      "name": "PARTY BUNTING",
+      "short_name": "Party bunting"
+    },
+    {
+      "StockCode": "22423",
+      "orders": 1479,
+      "quantity": 8801,
+      "gross": 111541.06,
+      "price": 12.75,
+      "name": "REGENCY CAKESTAND 3 TIER",
+      "short_name": "Three-tier cake stand"
+    },
+    {
+      "StockCode": "20725",
+      "orders": 1274,
+      "quantity": 14042,
+      "gross": 27047.97,
+      "price": 1.65,
+      "name": "LUNCH BAG RED RETROSPOT",
+      "short_name": "Red lunch bag"
+    },
+    {
+      "StockCode": "84879",
+      "orders": 1227,
+      "quantity": 30111,
+      "gross": 48738.31,
+      "price": 1.69,
+      "name": "ASSORTED COLOUR BIRD ORNAMENT",
+      "short_name": "Bird ornaments"
+    },
+    {
+      "StockCode": "22720",
+      "orders": 1152,
+      "quantity": 5339,
+      "gross": 27738.12,
+      "price": 4.95,
+      "name": "SET OF 3 CAKE TINS PANTRY DESIGN",
+      "short_name": "Pantry cake tins"
+    },
+    {
+      "StockCode": "22197",
+      "orders": 1121,
+      "quantity": 44826,
+      "gross": 40838.43,
+      "price": 0.85,
+      "name": "POPCORN HOLDER",
+      "short_name": "Popcorn holder"
+    }
+  ],
+  "network_nodes": [
+    {
+      "code": "85099B",
+      "name": "JUMBO BAG RED RETROSPOT",
+      "short_name": "Red retrospot",
+      "weighted_degree": 1752,
+      "discovery_baskets": 1168
+    },
+    {
+      "code": "22386",
+      "name": "JUMBO BAG PINK POLKADOT",
+      "short_name": "Pink polkadot",
+      "weighted_degree": 1449,
+      "discovery_baskets": 760
+    },
+    {
+      "code": "21931",
+      "name": "JUMBO STORAGE BAG SUKI",
+      "short_name": "Suki",
+      "weighted_degree": 1423,
+      "discovery_baskets": 730
+    },
+    {
+      "code": "22411",
+      "name": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+      "short_name": "Vintage paisley",
+      "weighted_degree": 1365,
+      "discovery_baskets": 705
+    },
+    {
+      "code": "85099C",
+      "name": "JUMBO  BAG BAROQUE BLACK WHITE",
+      "short_name": "Baroque black/white",
+      "weighted_degree": 1147,
+      "discovery_baskets": 569
+    }
+  ],
+  "network_edges": [
+    {
+      "source": "85099B",
+      "target": "22386",
+      "weight": 512
+    },
+    {
+      "source": "85099B",
+      "target": "21931",
+      "weight": 448
+    },
+    {
+      "source": "85099B",
+      "target": "22411",
+      "weight": 430
+    },
+    {
+      "source": "85099B",
+      "target": "85099C",
+      "weight": 362
+    },
+    {
+      "source": "22386",
+      "target": "21931",
+      "weight": 350
+    },
+    {
+      "source": "22386",
+      "target": "22411",
+      "weight": 323
+    },
+    {
+      "source": "22386",
+      "target": "85099C",
+      "weight": 264
+    },
+    {
+      "source": "21931",
+      "target": "22411",
+      "weight": 358
+    },
+    {
+      "source": "21931",
+      "target": "85099C",
+      "weight": 267
+    },
+    {
+      "source": "22411",
+      "target": "85099C",
+      "weight": 254
+    }
+  ],
+  "audit": [
+    {
+      "step": "Source workbook",
+      "remaining": 541909,
+      "removed": 0
+    },
+    {
+      "step": "Remove exact duplicate rows",
+      "remaining": 536641,
+      "removed": 5268
+    },
+    {
+      "step": "Valid invoice date",
+      "remaining": 536641,
+      "removed": 0
+    },
+    {
+      "step": "Complete months Jan-Nov 2011",
+      "remaining": 469414,
+      "removed": 67227
+    },
+    {
+      "step": "Positive non-cancelled purchase lines",
+      "remaining": 459054,
+      "removed": 10360
+    },
+    {
+      "step": "Product-like stock codes",
+      "remaining": 456599,
+      "removed": 2455
+    },
+    {
+      "step": "Known description and country",
+      "remaining": 456599,
+      "removed": 0
+    }
+  ],
+  "gross_purchase_value": 8841679.899999999
+}

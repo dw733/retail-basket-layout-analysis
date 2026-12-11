@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+data/cleaned/
+appendices/
+charts/*.png
+charts/*.svg
+!charts/03_companions.svg
+data/derived/*
+!data/derived/layout_evidence.json
+!data/derived/summary.json
+!data/derived/cleaning_audit.csv

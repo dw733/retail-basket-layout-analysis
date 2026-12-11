@@ -1,0 +1,452 @@
+{
+  "source": {
+    "name": "UCI Online Retail, UK positive purchase invoices, Jan\u2013Nov 2011",
+    "url": "https://archive.ics.uci.edu/dataset/352/online-retail",
+    "sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d",
+    "license": "CC BY 4.0",
+    "attribution": "Chen, D. (2015). Online Retail. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33"
+  },
+  "selection_rule": "Jan\u2013Aug discovery only: top 30 products by invoice presence, pair count >=100 and lift >=2.",
+  "products": [
+    {
+      "code": "85099B",
+      "name": "JUMBO BAG RED RETROSPOT"
+    },
+    {
+      "code": "22386",
+      "name": "JUMBO BAG PINK POLKADOT"
+    },
+    {
+      "code": "21931",
+      "name": "JUMBO STORAGE BAG SUKI"
+    },
+    {
+      "code": "22411",
+      "name": "JUMBO SHOPPER VINTAGE RED PAISLEY"
+    },
+    {
+      "code": "85099C",
+      "name": "JUMBO  BAG BAROQUE BLACK WHITE"
+    }
+  ],
+  "discovery_baskets": 9815,
+  "later_baskets": 5901,
+  "discovery_pairs": [
+    {
+      "other": "22386",
+      "shared_baskets": 512,
+      "support_pct": 5.21650534895568,
+      "lift": 5.66113914924297
+    },
+    {
+      "other": "21931",
+      "shared_baskets": 448,
+      "support_pct": 4.56444218033622,
+      "lift": 5.157065115406268
+    },
+    {
+      "other": "22411",
+      "shared_baskets": 430,
+      "support_pct": 4.381049414161997,
+      "lift": 5.125388613620907
+    },
+    {
+      "other": "85099C",
+      "shared_baskets": 362,
+      "support_pct": 3.6882322975038204,
+      "lift": 5.346182319377904
+    }
+  ],
+  "confirmation_pairs": [
+    {
+      "other": "22386",
+      "shared_baskets": 221,
+      "support_pct": 3.745127944416201,
+      "lift": 6.599802631578948
+    },
+    {
+      "other": "21931",
+      "shared_baskets": 193,
+      "support_pct": 3.2706320962548716,
+      "lift": 6.243930921052631
+    },
+    {
+      "other": "22411",
+      "shared_baskets": 179,
+      "support_pct": 3.0333841721742076,
+      "lift": 5.4460845982511135
+    },
+    {
+      "other": "85099C",
+      "shared_baskets": 163,
+      "support_pct": 2.7622436875105914,
+      "lift": 6.131827570379437
+    }
+  ],
+  "patterns": [
+    {
+      "indices": [
+        0
+      ],
+      "invoices": 216
+    },
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "invoices": 74
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "invoices": 26
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "invoices": 15
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "invoices": 50
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "invoices": 14
+    },
+    {
+      "indices": [
+        0,
+        1,
+        3
+      ],
+      "invoices": 15
+    },
+    {
+      "indices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "invoices": 11
+    },
+    {
+      "indices": [
+        0,
+        1,
+        4
+      ],
+      "invoices": 16
+    },
+    {
+      "indices": [
+        0,
+        2
+      ],
+      "invoices": 41
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3
+      ],
+      "invoices": 18
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "invoices": 11
+    },
+    {
+      "indices": [
+        0,
+        2,
+        4
+      ],
+      "invoices": 18
+    },
+    {
+      "indices": [
+        0,
+        3
+      ],
+      "invoices": 40
+    },
+    {
+      "indices": [
+        0,
+        3,
+        4
+      ],
+      "invoices": 19
+    },
+    {
+      "indices": [
+        0,
+        4
+      ],
+      "invoices": 24
+    },
+    {
+      "indices": [
+        1
+      ],
+      "invoices": 62
+    },
+    {
+      "indices": [
+        1,
+        2
+      ],
+      "invoices": 11
+    },
+    {
+      "indices": [
+        1,
+        2,
+        3
+      ],
+      "invoices": 1
+    },
+    {
+      "indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invoices": 1
+    },
+    {
+      "indices": [
+        1,
+        2,
+        4
+      ],
+      "invoices": 2
+    },
+    {
+      "indices": [
+        1,
+        3
+      ],
+      "invoices": 5
+    },
+    {
+      "indices": [
+        1,
+        3,
+        4
+      ],
+      "invoices": 7
+    },
+    {
+      "indices": [
+        1,
+        4
+      ],
+      "invoices": 15
+    },
+    {
+      "indices": [
+        2
+      ],
+      "invoices": 60
+    },
+    {
+      "indices": [
+        2,
+        3
+      ],
+      "invoices": 15
+    },
+    {
+      "indices": [
+        2,
+        3,
+        4
+      ],
+      "invoices": 3
+    },
+    {
+      "indices": [
+        2,
+        4
+      ],
+      "invoices": 14
+    },
+    {
+      "indices": [
+        3
+      ],
+      "invoices": 96
+    },
+    {
+      "indices": [
+        3,
+        4
+      ],
+      "invoices": 12
+    },
+    {
+      "indices": [
+        4
+      ],
+      "invoices": 41
+    }
+  ],
+  "baseline_positions": [
+    [
+      1,
+      3
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      9,
+      8
+    ]
+  ],
+  "proposed_positions": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "default_assumptions": {
+    "aisle_spacing_m": 4,
+    "bay_spacing_m": 2,
+    "capacity_slots": 5
+  },
+  "simulation": {
+    "baseline_metres": 65020.0,
+    "proposed_metres": 20464.0,
+    "reduction_pct": 68.5266071977853
+  },
+  "sensitivity": [
+    {
+      "aisle": 3,
+      "bay": 1.5,
+      "baseline_metres": 48765.0,
+      "proposed_metres": 15348.0,
+      "reduction_pct": 68.5266071977853
+    },
+    {
+      "aisle": 3,
+      "bay": 2,
+      "baseline_metres": 54940.0,
+      "proposed_metres": 16840.0,
+      "reduction_pct": 69.34838005096469
+    },
+    {
+      "aisle": 3,
+      "bay": 2.5,
+      "baseline_metres": 61115.0,
+      "proposed_metres": 18332.0,
+      "reduction_pct": 70.0040906487769
+    },
+    {
+      "aisle": 4,
+      "bay": 1.5,
+      "baseline_metres": 58845.0,
+      "proposed_metres": 18972.0,
+      "reduction_pct": 67.75936783074178
+    },
+    {
+      "aisle": 4,
+      "bay": 2,
+      "baseline_metres": 65020.0,
+      "proposed_metres": 20464.0,
+      "reduction_pct": 68.5266071977853
+    },
+    {
+      "aisle": 4,
+      "bay": 2.5,
+      "baseline_metres": 71195.0,
+      "proposed_metres": 21956.0,
+      "reduction_pct": 69.16075567104431
+    },
+    {
+      "aisle": 5,
+      "bay": 1.5,
+      "baseline_metres": 68925.0,
+      "proposed_metres": 22596.0,
+      "reduction_pct": 67.21653971708379
+    },
+    {
+      "aisle": 5,
+      "bay": 2,
+      "baseline_metres": 75100.0,
+      "proposed_metres": 24088.0,
+      "reduction_pct": 67.9254327563249
+    },
+    {
+      "aisle": 5,
+      "bay": 2.5,
+      "baseline_metres": 81275.0,
+      "proposed_metres": 25580.0,
+      "reduction_pct": 68.5266071977853
+    }
+  ],
+  "eligible_later_invoices": 953,
+  "multi_product_later_invoices": 478,
+  "limits": [
+    "Coordinates are an illustrative grid, not a measured warehouse layout.",
+    "Routes include only the five selected SKUs and return to the staging point; all other products are excluded.",
+    "Manhattan travel assumes unrestricted orthogonal movement; rack obstacles and cross-aisle restrictions are not modelled.",
+    "Capacity means one slot per selected SKU; real product dimensions, replenishment and safety constraints are unavailable.",
+    "Calculated distance changes are simulations. No actual picking time, labour saving or accuracy improvement was measured.",
+    "Product selection uses discovery invoices. Later invoices evaluate the fixed proposed zone."
+  ]
+}
