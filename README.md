@@ -1,4 +1,4 @@
-# Retail Basket and Layout Analysis
+# RetailFlow: From Baskets to a Picking Decision
 
 [![Project checks](https://github.com/dw733/retail-basket-layout-analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/retail-basket-layout-analysis/actions/workflows/tests.yml)
 
