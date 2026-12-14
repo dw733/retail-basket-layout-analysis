@@ -2,7 +2,7 @@
 
 The original group course project and team contributions are described below. The current version includes a later independent portfolio extension.
 
-AI assistance.
+I used AI assistance when I ran into problems or gaps in my knowledge.
 
 [![Project checks](https://github.com/dw733/retail-basket-layout-analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/retail-basket-layout-analysis/actions/workflows/tests.yml)
 
