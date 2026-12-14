@@ -1,5 +1,7 @@
 # RetailFlow: From Baskets to a Picking Decision
 
+Group course project with an assisted portfolio extension. I’m continuing to review the extension while learning and applying basket analysis and layout simulation; the original team contributions are described below.
+
 [![Project checks](https://github.com/dw733/retail-basket-layout-analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/retail-basket-layout-analysis/actions/workflows/tests.yml)
 
 The original Durham College Data Visualization group project is by Mohamed Barakat, Ahmed Barakat, Hasan Syed and Hoang Anh Nguyen. Mohamed led the story and contributed product-pair ranking and attachment analysis.
