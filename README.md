@@ -2,7 +2,7 @@
 
 The original Durham College Data Visualization group project is by Mohamed Barakat, Ahmed Barakat, Hasan Syed and Hoang Anh Nguyen. Mohamed led the story and contributed product-pair ranking and attachment analysis.
 
-[Download the interactive demo](https://github.com/dw733/retail-basket-layout-analysis/raw/refs/heads/main/explore.html) · Open the saved HTML file in a browser.
+[**Compare layouts**](https://dw733.github.io/applied-data-science-portfolio/retail.html) · [Download HTML](https://github.com/dw733/retail-basket-layout-analysis/raw/refs/heads/main/explore.html)
 
 ![RetailFlow basket and layout analysis interactive preview](preview.png)
 
