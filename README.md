@@ -1,12 +1,16 @@
-# RetailFlow: From Baskets to a Picking Decision
-
-I continued developing this group course project through a personal portfolio extension. The original team and contributions are listed below.
-
-I used AI assistance when I ran into problems or gaps in my knowledge.
-
-[![Project checks](https://github.com/dw733/retail-basket-layout-analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/retail-basket-layout-analysis/actions/workflows/tests.yml)
+# RetailFlow basket and layout analysis
 
 The original Durham College Data Visualization group project is by Mohamed Barakat, Ahmed Barakat, Hasan Syed and Hoang Anh Nguyen. Mohamed led the story and contributed product-pair ranking and attachment analysis.
+
+[Download the interactive demo](https://github.com/dw733/retail-basket-layout-analysis/raw/refs/heads/main/explore.html) · Open the saved HTML file in a browser.
+
+![RetailFlow basket and layout analysis interactive preview](preview.png)
+
+Does placing frequently paired products together still help when every layout has the same shelf locations? In a 12-product simulation across **2,320 later orders**, paired placement reduced modelled travel by **2.21%** versus popularity placement, including refill trips.
+
+Run `python code/compare.py` after fetching the workbook. The [comparison](comparison.json) uses a SQL self-join on distinct invoice items, 100 seeded random layouts and one fixed aisle traversal rule. Each slot starts with 48 units. A refill is a return trip to staging. Product sizes and real travel paths are unknown. This is separate from the original five-item experiment, which also changed the distance to staging.
+
+[![Project checks](https://github.com/dw733/retail-basket-layout-analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/retail-basket-layout-analysis/actions/workflows/tests.yml)
 
 The portfolio extension asks what the basket pattern would mean under explicit warehouse-layout assumptions. It selects five co-ordered products using January–August invoices, then compares fixed layouts on September–November invoices.
 
@@ -46,3 +50,5 @@ python -m unittest -v
 A real pilot needs measured travel paths, item dimensions, replenishment and storage constraints. A controlled comparison should then measure pick time and errors while accounting for order mix. The layout simulator makes those missing assumptions visible instead of turning basket co-occurrence into an unsupported savings claim.
 
 [Verification record](docs/VERIFICATION.md) · [Code walkthrough](docs/INTERVIEW_GUIDE.md)
+
+Group coursework with an individual extension. AI assistance used for development and documentation.
